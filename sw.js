@@ -2,7 +2,7 @@
    ★アプリを更新したら、必ず下の CACHE の数字を上げること（v1 → v2）。
      上げないと、古い画面がキャッシュから開き続けます。
    ※github.io は他の自作アプリと同じ場所なので、消すのは 'chordcho-' で始まる古いキャッシュだけ。 */
-const CACHE = 'chordcho-v1';
+const CACHE = 'chordcho-v2';
 const ASSETS = [
   './',
   './index.html',
